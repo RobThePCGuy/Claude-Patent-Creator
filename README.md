@@ -12,7 +12,7 @@
 
 > **This is a beta, and it can be wrong.** It writes drafts for a registered patent attorney or agent to review. It doesn't give legal advice, and it doesn't file anything. A clean report doesn't mean your application is ready to file, so have a professional check it first. Found a problem? [Report it here](https://github.com/RobThePCGuy/Claude-Patent-Creator/issues).
 
-I built this because I needed to file a patent myself. I used AI to build the system, used the system to file the patent, and it worked. Now it's open source so anyone can use it. You do not need to be a lawyer or a programmer. If you can describe your idea in a chat window, you can use this.
+I built this because I thought I needed a patent. I used it to file a provisional application, and along the way I learned I didn't need the patent at all. So I published the idea and moved on. Finding that out before paying for the rest is worth as much as a good draft. Now it's open source so anyone can use it.
 
 In plain terms, this tool lets you:
 
