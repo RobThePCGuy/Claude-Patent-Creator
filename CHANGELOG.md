@@ -7,6 +7,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.3.5] - 2026-12-31
+
+### Changed
+- The Claude Code plugin is now named `patent-creator` (plugin version 1.2.0).
+  The old name, `claude-patent-creator-standalone`, is refused by Claude's
+  plugin directory because outside plugins can't start with `claude-`. The
+  marketplace maps the old name to the new one for existing installs. Prefixed
+  commands change too: `/patent-creator:create-patent`.
+- The end of `patent-creator setup` prints the new install command.
+- The README says at the top that this is a beta, can be wrong, isn't legal
+  advice, and that a professional should check a draft before filing.
+
+### Removed
+- `development-assistant`, `testing-assistant` and the `patent-development`
+  agent no longer ship in the plugin. They are for working on this repository
+  and now live in `.claude/`, where Claude Code loads them from a checkout.
+
 ## [0.3.4] - 2026-11-26
 
 ### Fixed

@@ -5,14 +5,17 @@
   },
   "metadata": {
     "description": "USPTO patent creation and analysis system with hybrid RAG search, worldwide Google Patents search, automated compliance checking, prior art search, and diagram generation.",
-    "version": "1.1.17"
+    "version": "1.2.0"
+  },
+  "renames": {
+    "claude-patent-creator-standalone": "patent-creator"
   },
   "plugins": [
     {
-      "name": "claude-patent-creator-standalone",
+      "name": "patent-creator",
       "source": "./",
       "description": "Patent drafting, prior-art search, USPTO rule search and compliance checks for Claude Code. Needs the companion patent-creator tool (README Quick Start, Step 1) for search and checks.",
-      "version": "1.1.17",
+      "version": "1.2.0",
       "author": {
         "name": "RobThePCGuy"
       },

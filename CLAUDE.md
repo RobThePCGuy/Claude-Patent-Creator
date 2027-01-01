@@ -9,7 +9,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ```bash
 # In Claude Code — add the marketplace and install the plugin
 /plugin marketplace add RobThePCGuy/Claude-Patent-Creator
-/plugin install claude-patent-creator-standalone@claude-patent-creator
+/plugin install patent-creator@claude-patent-creator
 ```
 
 ### As a pip Package (MCP Server Mode)
@@ -101,10 +101,8 @@ Claude will automatically activate specialized skills based on your task. These 
 | Skill | Activate When | What It Provides |
 |-------|---------------|------------------|
 | **setup-assistant** | Installing, configuring, authenticating, or troubleshooting setup | Complete installation lifecycle from pre-checks to first-use validation |
-| **development-assistant** | Adding features, creating MCP tools, extending functionality | Feature development lifecycle with templates and best practices |
 | **index-manager** | Building, rebuilding, or optimizing the MPEP index | MPEP index lifecycle from PDF downloads to production optimization |
 | **troubleshooting-assistant** | Encountering errors, performance issues, or unexpected behavior | Systematic 6-step diagnostic methodology for all components |
-| **testing-assistant** | Running tests, validation, or quality assurance | Complete test suite execution and validation workflows |
 | **patent-reviewer** | Reviewing patent applications for USPTO compliance | Expert review system with automated compliance checking |
 | **patent-claims-analyzer** | Reviewing claims specifically for 35 USC 112(b) | Deep-dive claims analysis (definiteness, antecedent basis, structure) |
 | **patent-search** | Searching patents, prior art, or competitive intelligence | BigQuery (100M+) search workflows via MCP tools |
@@ -119,6 +117,8 @@ Claude will automatically activate specialized skills based on your task. These 
 | **epc-search** | Searching EPC, EPO Guidelines, PCT rules | `search_patent_law` with jurisdiction filtering |
 
 Each skill includes its reference documentation in `skills/[skill-name]/SKILL.md`.
+
+Two skills (`development-assistant`, `testing-assistant`) and the `patent-development` agent are for working on this repository. They live in `.claude/`, load when Claude Code runs in a checkout, and are not part of the installed plugin.
 
 ---
 
@@ -233,8 +233,8 @@ mcp_server/              # Core MCP server and tools
 +-- diagram_generator.py       # Graphviz diagram tools
 
 commands/                # Slash commands (15)
-skills/                  # Specialized skills (17)
-agents/                  # Autonomous agents (13)
+skills/                  # Specialized skills (15)
+agents/                  # Autonomous agents (12)
 hooks/                   # Event-driven hooks
 scripts/                 # Testing and setup utilities
 data/                    # Index storage (git-ignored)
@@ -419,9 +419,9 @@ python scripts/test_install.py
 | **Dependencies** | `pyproject.toml` | All package requirements |
 | **Configuration** | `.env` | Environment variables |
 | **CLI Tool** | `mcp_server/cli.py` | `patent-creator` command |
-| **Skills** | `.claude/skills/` | Specialized skill documentation |
+| **Skills** | `skills/` | Specialized skill documentation |
 | **Subagents** | `agents/` | Autonomous workflow subagents |
-| **Commands** | `.claude/commands/` | Slash command definitions |
+| **Commands** | `commands/` | Slash command definitions |
 
 ### Environment Variables
 
@@ -499,10 +499,10 @@ results = search.search_by_keywords("neural networks", limit=10)
 For detailed guidance on specific tasks, Claude will automatically activate the appropriate skill:
 
 - **Installation issues?** -> setup-assistant skill
-- **Want to add a feature?** -> development-assistant skill
+- **Want to add a feature?** -> development-assistant skill (in `.claude/skills/`)
 - **Something broken?** -> troubleshooting-assistant skill
 - **Need to rebuild index?** -> index-manager skill
-- **Running tests?** -> testing-assistant skill
+- **Running tests?** -> testing-assistant skill (in `.claude/skills/`)
 
 Each skill contains comprehensive reference documentation and step-by-step workflows.
 

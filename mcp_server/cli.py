@@ -1001,7 +1001,7 @@ def setup_command(args):
         file=sys.stderr,
     )
     print(
-        "  claude plugin install claude-patent-creator-standalone@claude-patent-creator",
+        "  claude plugin install patent-creator@claude-patent-creator",
         file=sys.stderr,
     )
     print(
