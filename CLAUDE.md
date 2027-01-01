@@ -120,6 +120,8 @@ Each skill includes its reference documentation in `skills/[skill-name]/SKILL.md
 
 Two skills (`development-assistant`, `testing-assistant`) and the `patent-development` agent are for working on this repository. They live in `.claude/`, load when Claude Code runs in a checkout, and are not part of the installed plugin.
 
+`patent-creator/` is the text-only copy submitted to Claude's plugin directory. Never edit it by hand. After changing `skills/`, `agents/`, `commands/` or the plugin version, run `python scripts/build_plugin.py` and commit the result.
+
 ---
 
 ## Subagents System
