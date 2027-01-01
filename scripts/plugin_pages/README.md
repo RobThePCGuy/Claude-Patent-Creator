@@ -30,17 +30,21 @@ Patent search also needs a free key from SerpApi or the European Patent Office. 
 
 ## What leaves your computer
 
-The plugin itself has no server, no hooks and no tracking. Claude reads what you give it, as in any Claude conversation. When you ask for a search, the Patent Creator tools send the search terms to the service you set up:
+The plugin itself has no server, no hooks and no tracking. Claude reads what you give it, as in any Claude conversation. When you ask for a search, the Patent Creator tools send the search terms to the service that answers it:
 
 - SerpApi, for Google Patents
 - the European Patent Office's OPS service
 - Google BigQuery, if you turn it on
 - the USPTO's Open Data Portal, if you turn it on
-- OpenAlex, Semantic Scholar and arXiv, for published papers
+- OpenAlex, Semantic Scholar, arXiv and Crossref, for published papers
+- the Internet Archive, to check when a web page was first public
+- Anthropic's or OpenAI's API, to reword rule searches, only if you turn it on
 
 An idea that isn't filed yet is worth being careful with. Keep search terms general enough that they don't give away the invention.
 
 The rule search and the automated checks run on your computer. Setup downloads the rulebooks from the USPTO, the European Patent Office and WIPO, and the search models from Hugging Face.
+
+Drafts can include inventor names and addresses. They're saved on your computer, and none of it is sent to the developer. The full details are in the [privacy policy](https://github.com/RobThePCGuy/Claude-Patent-Creator/blob/main/PRIVACY.md).
 
 ## Source
 

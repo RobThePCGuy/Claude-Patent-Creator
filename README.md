@@ -637,7 +637,7 @@ For detailed documentation: [CLAUDE.md](CLAUDE.md) | For security issues: [SECUR
 
 ## License
 
-MIT License. See [LICENSE](LICENSE) for details.
+MIT License. See [LICENSE](LICENSE) for details. What the tools save and send is in the [privacy policy](PRIVACY.md).
 
 ---
 

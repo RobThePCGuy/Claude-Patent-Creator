@@ -31,13 +31,7 @@ Use [GitHub Security Advisories](https://github.com/RobThePCGuy/Claude-Patent-Cr
 
 ### External API Communication
 
-| API | Data Sent | Purpose |
-|-----|-----------|---------|
-| BigQuery | Search queries | Patent search (100M+) |
-| USPTO API | Search queries | Live patent lookup |
-| HuggingFace | Model downloads | Embedding/reranker models (first run only) |
-
-Queries are sent over HTTPS. No patent application content is transmitted to external services.
+Searches send their terms to outside services over HTTPS. [PRIVACY.md](PRIVACY.md) lists each service, what it gets and when it's used. Draft applications aren't uploaded to them.
 
 ### What IS a Security Issue
 

@@ -8,6 +8,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 ## [Unreleased]
 
 ### Added
+- `PRIVACY.md`, which lists what the plugin and tools read, save and send. The
+  plugin links to it (plugin version 1.2.1).
 - `patent-creator/`, a text-only copy of the plugin for Claude's plugin
   directory, which refuses hooks, scripts and install commands from
   organizations it hasn't Verified. `scripts/build_plugin.py` builds

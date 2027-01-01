@@ -7,6 +7,7 @@
   "homepage": "https://github.com/RobThePCGuy/Claude-Patent-Creator",
   "repository": "https://github.com/RobThePCGuy/Claude-Patent-Creator",
   "license": "MIT",
+  "privacyPolicyUrl": "https://github.com/RobThePCGuy/Claude-Patent-Creator/blob/main/PRIVACY.md",
   "keywords": [
     "patent",
     "uspto",
@@ -18,5 +19,5 @@
     "bigquery",
     "diagrams"
   ],
-  "version": "1.2.0"
+  "version": "1.2.1"
 }
