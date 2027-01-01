@@ -23,7 +23,7 @@ patent-creator-venv/bin/pip install git+https://github.com/RobThePCGuy/Claude-Pa
 patent-creator-venv/bin/patent-creator setup
 ```
 
-Setup takes 25-40 minutes without an NVIDIA GPU and ends by testing the connection to Claude Code. Then restart Claude Code and ask: "Search MPEP for claim definiteness". From a plugin, `/claude-patent-creator-standalone:setup-patent-system` does the same steps into the same folder.
+Setup takes 25-40 minutes without an NVIDIA GPU and ends by testing the connection to Claude Code. Then restart Claude Code and ask: "Search MPEP for claim definiteness". From a plugin, `/patent-creator:setup-patent-system` does the same steps into the same folder.
 
 ## Complete Setup Lifecycle
 

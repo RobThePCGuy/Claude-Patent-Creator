@@ -86,4 +86,4 @@ Rerun setup or the failed rebuild after changing settings. Restart Claude Code t
 
 If an upgrade changes PyTorch, rerun setup and repeat the CUDA operation test. Read actual failures instead of assuming GPU support was installed. Use the venv interpreter for any package commands; a system `pip` modifies a different environment.
 
-For an installation that is not yet present, follow [README Quick Start](../README.md). For source-checkout diagnostics, see the [Testing Assistant skill](../skills/testing-assistant/SKILL.md).
+For an installation that is not yet present, follow [README Quick Start](../README.md). For source-checkout diagnostics, see the [Testing Assistant skill](../.claude/skills/testing-assistant/SKILL.md).

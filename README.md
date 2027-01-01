@@ -122,7 +122,7 @@ Step 1 gives Claude the tools. This step adds the guided workflows, like `/creat
 
 ```
 /plugin marketplace add RobThePCGuy/Claude-Patent-Creator
-/plugin install claude-patent-creator-standalone@claude-patent-creator
+/plugin install patent-creator@claude-patent-creator
 ```
 
 Quit Claude Code completely and open it again. Then ask it:
@@ -171,7 +171,7 @@ To test the connection to Claude Code, starting the tool exactly the way Claude 
 <details>
 <summary><strong>Other ways to install</strong></summary>
 
-**Let Claude do the install.** After Step 2, type `/claude-patent-creator-standalone:setup-patent-system` in Claude Code. Claude makes the private folder, installs and runs setup for you. Skip this if you already did Step 1.
+**Let Claude do the install.** After Step 2, type `/patent-creator:setup-patent-system` in Claude Code. Claude makes the private folder, installs and runs setup for you. Skip this if you already did Step 1.
 
 **From a copy of the code** (for people changing the code):
 
@@ -350,9 +350,7 @@ You don't need to call these directly. Just describe what you want to do and the
 | **patent-application-creator** | Drafting a patent application interactively | Guided end-to-end workflow (prior art, claims, spec, diagrams, compliance) |
 | **prior-art-search** | Novelty or freedom-to-operate analysis | 7-step prior art discovery methodology |
 | **index-manager** | Building or rebuilding the search index | MPEP index lifecycle management |
-| **development-assistant** | Adding features or creating tools | Development workflows and patterns |
 | **troubleshooting-assistant** | Something's broken | Systematic 6-step diagnostics |
-| **testing-assistant** | Running tests or validation | Test suite execution |
 | **epc-search** | European or PCT law questions | Search of the EPC, EPO Guidelines and PCT rules |
 | **epo-patent-analyzer** | Checking an application for EPO filing | Art. 84 and Art. 83 EPC checks |
 | **epo-patent-search** | Searching European patents | Worldwide EPO OPS search; Google Patents/BigQuery support an explicit EP filter |
@@ -360,7 +358,7 @@ You don't need to call these directly. Just describe what you want to do and the
 
 ### Agents (long-running, work independently)
 
-These run in the background while you keep working on other things. There are 13 in `agents/`; these two are the ones you'll start yourself.
+These run in the background while you keep working on other things. There are 12 in `agents/`; these two are the ones you'll start yourself.
 
 | Agent | What it does | How long | Output |
 |---|---|---|---|
@@ -388,7 +386,7 @@ To use them: "Create a patent for [your invention], use the patent-creator agent
 /test-system            # Run the system checks
 ```
 
-Installed from the marketplace, each command is also available with the plugin prefix, for example `/claude-patent-creator-standalone:create-patent`.
+Installed from the marketplace, each command is also available with the plugin prefix, for example `/patent-creator:create-patent`.
 
 ---
 
@@ -515,8 +513,8 @@ claude-patent-creator/
 │   ├── diagram_generator.py       # Graphviz diagrams
 │   ├── tools/               # MCP tool definitions
 │   └── index/               # FAISS + BM25 index (git-ignored)
-├── skills/                  # Claude Code skills (17)
-├── agents/                  # Autonomous agents (13)
+├── skills/                  # Claude Code skills (15)
+├── agents/                  # Autonomous agents (12)
 ├── commands/                # Slash commands (16)
 ├── hooks/                   # Event-driven automation
 ├── scripts/                 # Testing and utilities

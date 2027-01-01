@@ -7,7 +7,7 @@ model: sonnet
 
 # Patent Development Agent
 
-Read `${CLAUDE_PLUGIN_ROOT}/skills/development-assistant/SKILL.md` for executable API examples and `${CLAUDE_PLUGIN_ROOT}/skills/testing-assistant/SKILL.md` for test commands. Make changes in a source checkout, not the installed site-packages directory.
+Read `.claude/skills/development-assistant/SKILL.md` for executable API examples and `.claude/skills/testing-assistant/SKILL.md` for test commands. Make changes in a source checkout, not the installed site-packages directory.
 
 ## Development patterns
 
