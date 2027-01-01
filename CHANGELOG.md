@@ -8,9 +8,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 ## [Unreleased]
 
 ### Added
-- `directory-plugin/`, a text-only copy of the plugin for Claude's plugin
+- `patent-creator/`, a text-only copy of the plugin for Claude's plugin
   directory, which refuses hooks, scripts and install commands from
-  organizations it hasn't Verified. `scripts/build_directory_plugin.py` builds
+  organizations it hasn't Verified. `scripts/build_plugin.py` builds
   it from `skills/`, `agents/` and `commands/`, and a test fails when it is out
   of date. The full plugin is unchanged.
 

@@ -1,4 +1,4 @@
-"""directory-plugin/ is built from the full plugin, and holds only what Claude's
+"""patent-creator/ is built from the full plugin, and holds only what Claude's
 plugin directory accepts from an organization it hasn't Verified."""
 
 import importlib.util
@@ -9,9 +9,9 @@ from pathlib import Path
 import pytest
 
 ROOT = Path(__file__).resolve().parent.parent
-PLUGIN = ROOT / "directory-plugin"
+PLUGIN = ROOT / "patent-creator"
 
-spec = importlib.util.spec_from_file_location("build_directory_plugin", ROOT / "scripts" / "build_directory_plugin.py")
+spec = importlib.util.spec_from_file_location("build_plugin", ROOT / "scripts" / "build_plugin.py")
 builder = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(builder)
 
@@ -28,7 +28,7 @@ def texts():
 def test_committed_copy_is_current(tmp_path):
     builder.build(tmp_path / "out")
     stale = files(tmp_path / "out") != files(PLUGIN)
-    assert not stale, "Run: python scripts/build_directory_plugin.py"
+    assert not stale, "Run: python scripts/build_plugin.py"
 
 
 def test_build_never_deletes_another_folder(tmp_path):

@@ -1,15 +1,15 @@
-"""Build directory-plugin/, the copy of the plugin that Claude's plugin
+"""Build patent-creator/, the copy of the plugin that Claude's plugin
 directory accepts.
 
 From an organization it hasn't Verified, the directory refuses hooks, scripts,
 install commands, tool grants and unlisted frontmatter keys. The full plugin at
 the repository root has all of them, so this writes a text-only copy from the
-same skills, agents and commands. Files in scripts/directory_plugin/ replace
+same skills, agents and commands. Files in scripts/plugin_pages/ replace
 the ones that can't be adapted line by line.
 
-Usage: python scripts/build_directory_plugin.py
+Usage: python scripts/build_plugin.py
 Run it after changing skills/, agents/, commands/ or the plugin version.
-tests/test_directory_plugin.py fails when the committed copy is out of date.
+tests/test_plugin_copy.py fails when the committed copy is out of date.
 """
 
 import json
@@ -18,8 +18,8 @@ import shutil
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-OVERRIDES = ROOT / "scripts" / "directory_plugin"
-OUTPUT = ROOT / "directory-plugin"
+OVERRIDES = ROOT / "scripts" / "plugin_pages"
+OUTPUT = ROOT / "patent-creator"
 
 KEYS = {
     "skills": ("name", "description"),
@@ -100,7 +100,7 @@ def adapt(path: str, text: str) -> str:
 
 
 def build(out: Path = OUTPUT) -> None:
-    """Replace directory-plugin/. Any other folder must not exist yet, so a
+    """Replace patent-creator/. Any other folder must not exist yet, so a
     wrong path can't delete anything."""
     if out.exists():
         if out != OUTPUT:
