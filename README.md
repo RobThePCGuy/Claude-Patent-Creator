@@ -10,6 +10,8 @@
 
 > **New: [Patent Creator Studio](#the-easy-way-patent-creator-studio), a free desktop app for Mac and Windows.** Everything below, with no terminal and no Python setup. [Download it here](https://github.com/PatentCreatorStudio/Patent-Creator-Studio/releases).
 
+> **This is a beta, and it can be wrong.** It writes drafts for a registered patent attorney or agent to review. It doesn't give legal advice, and it doesn't file anything. A clean report doesn't mean your application is ready to file, so have a professional check it first. Found a problem? [Report it here](https://github.com/RobThePCGuy/Claude-Patent-Creator/issues).
+
 I built this because I needed to file a patent myself. I used AI to build the system, used the system to file the patent, and it worked. Now it's open source so anyone can use it. You do not need to be a lawyer or a programmer. If you can describe your idea in a chat window, you can use this.
 
 In plain terms, this tool lets you:

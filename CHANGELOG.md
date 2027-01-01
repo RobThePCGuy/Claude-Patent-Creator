@@ -16,6 +16,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
   marketplace maps the old name to the new one for existing installs. Prefixed
   commands change too: `/patent-creator:create-patent`.
 - The end of `patent-creator setup` prints the new install command.
+- The README says at the top that this is a beta, can be wrong, isn't legal
+  advice, and that a professional should check a draft before filing.
 
 ### Removed
 - `development-assistant`, `testing-assistant` and the `patent-development`
