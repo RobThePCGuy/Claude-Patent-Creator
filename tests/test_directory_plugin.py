@@ -6,6 +6,8 @@ import json
 import re
 from pathlib import Path
 
+import pytest
+
 ROOT = Path(__file__).resolve().parent.parent
 PLUGIN = ROOT / "directory-plugin"
 
@@ -27,6 +29,14 @@ def test_committed_copy_is_current(tmp_path):
     builder.build(tmp_path / "out")
     stale = files(tmp_path / "out") != files(PLUGIN)
     assert not stale, "Run: python scripts/build_directory_plugin.py"
+
+
+def test_build_never_deletes_another_folder(tmp_path):
+    keep = tmp_path / "keep.txt"
+    keep.write_text("x", encoding="utf-8")
+    with pytest.raises(SystemExit):
+        builder.build(tmp_path)
+    assert keep.exists()
 
 
 def test_only_text_and_images_under_the_size_limit():

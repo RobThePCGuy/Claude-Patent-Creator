@@ -7,7 +7,7 @@ the repository root has all of them, so this writes a text-only copy from the
 same skills, agents and commands. Files in scripts/directory_plugin/ replace
 the ones that can't be adapted line by line.
 
-Usage: python scripts/build_directory_plugin.py [OUTPUT_DIR]
+Usage: python scripts/build_directory_plugin.py
 Run it after changing skills/, agents/, commands/ or the plugin version.
 tests/test_directory_plugin.py fails when the committed copy is out of date.
 """
@@ -15,7 +15,6 @@ tests/test_directory_plugin.py fails when the committed copy is out of date.
 import json
 import re
 import shutil
-import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -100,8 +99,12 @@ def adapt(path: str, text: str) -> str:
     return text
 
 
-def build(out: Path) -> None:
+def build(out: Path = OUTPUT) -> None:
+    """Replace directory-plugin/. Any other folder must not exist yet, so a
+    wrong path can't delete anything."""
     if out.exists():
+        if out != OUTPUT:
+            raise SystemExit(f"{out} already exists")
         shutil.rmtree(out)
     (out / ".claude-plugin").mkdir(parents=True)
     for name in ("plugin.json", "icon.png"):
@@ -123,4 +126,4 @@ def build(out: Path) -> None:
 
 
 if __name__ == "__main__":
-    build(Path(sys.argv[1]) if len(sys.argv) > 1 else OUTPUT)
+    build()
