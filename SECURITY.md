@@ -31,7 +31,7 @@ Use [GitHub Security Advisories](https://github.com/RobThePCGuy/Claude-Patent-Cr
 
 ### External API Communication
 
-Searches send their terms to outside services over HTTPS. [PRIVACY.md](PRIVACY.md) lists each service, what it gets and when it's used. Draft applications aren't uploaded to them.
+Searches send their terms to outside services over HTTPS. [PRIVACY.md](PRIVACY.md) lists each service, what it gets and when it's used. Draft applications aren't uploaded to them, with one exception: if you turn on API-based rule-search expansion, claim text can go to Anthropic or OpenAI when the local claims checker can't run.
 
 ### What IS a Security Issue
 

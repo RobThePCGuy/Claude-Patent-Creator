@@ -120,7 +120,7 @@ Each skill includes its reference documentation in `skills/[skill-name]/SKILL.md
 
 Two skills (`development-assistant`, `testing-assistant`) and the `patent-development` agent are for working on this repository. They live in `.claude/`, load when Claude Code runs in a checkout, and are not part of the installed plugin.
 
-`patent-creator/` is the text-only copy submitted to Claude's plugin directory. Never edit it by hand. After changing `skills/`, `agents/`, `commands/` or the plugin version, run `python scripts/build_plugin.py` and commit the result.
+`patent-creator/` is a separate, smaller plugin for Claude's plugin directory, with its own version in `patent-creator/.claude-plugin/plugin.json`. It works without this repository's tools. The directory refuses scripts, hooks, install steps and any mention of adding an MCP server there, so keep it to Markdown that relies only on Claude's own abilities. `tests/test_directory_plugin.py` checks this.
 
 ---
 
