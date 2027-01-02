@@ -2,7 +2,12 @@
 
 Last updated: January 1, 2027
 
-This covers the Patent Creator plugin for Claude and the Patent Creator tools it uses, both made by Rob Adams (RobThePCGuy). Patent Creator Studio is a separate app and isn't covered here.
+This covers two things made by Rob Adams (RobThePCGuy):
+
+- **The plugin in Claude's plugin directory.** It's written instructions only. It uses none of the search services listed below. Claude reads what you give it and uses its own web search.
+- **The full Patent Creator plugin and tools from GitHub**, which you install on your computer. They can contact the services listed below.
+
+Patent Creator Studio is a separate app and isn't covered here.
 
 ## The short version
 
@@ -28,7 +33,7 @@ None of this is sent to me. It stays until you delete it.
 
 **Claude.** What you type, and the files Claude reads, go to Anthropic like any other Claude conversation. [Anthropic's privacy policy](https://www.anthropic.com/legal/privacy) covers that. Claude may also use its own web search.
 
-**Search services.** When a search runs, its terms, patent numbers or filters go to the service that answers it:
+**Search services (full tools only).** When a search runs, its terms, patent numbers or filters go to the service that answers it:
 
 | Service | Used for | When |
 |---|---|---|
@@ -38,13 +43,13 @@ None of this is sent to me. It stays until you delete it.
 | USPTO Open Data Portal | US application records | If you add a key |
 | OpenAlex, Semantic Scholar, arXiv, Crossref | Published papers | When you search for papers |
 | Internet Archive | When a web page was first public | When you check a page's history; the page's address is sent |
-| Anthropic or OpenAI API | Rewording a rule search to find more | Off unless you turn it on and add a key |
+| Anthropic or OpenAI API | Rewording a rule search to find more | Off unless you turn it on and add a key. If the claims checker can't run, this can include the full text of your claims |
 
 If you add a key, it goes to the service it belongs to. Each service can see your internet address and has its own privacy policy.
 
-**Downloads.** Setup downloads the rulebooks from the USPTO, the European Patent Office and WIPO, the search models from Hugging Face, and software from its usual download sites. Your invention isn't part of those requests.
+**Downloads (full tools only).** Setup downloads the rulebooks from the USPTO, the European Patent Office and WIPO, the search models from Hugging Face, and software from its usual download sites. Your invention isn't part of those requests.
 
-The rule search and the automated checks run on your computer.
+With that API option off, the rule search and the automated checks run on your computer.
 
 ## If your idea isn't filed yet
 
@@ -52,7 +57,7 @@ Search terms can give an idea away. Keep them general enough that they don't des
 
 ## Deleting your data
 
-Delete the draft files and the tools' data and settings folders. Running `patent-creator health` shows where the data folder is, and `patent-creator config path` shows the settings file. To delete something a search service has kept, contact that service.
+Delete the draft files and the tools' data and settings folders. Running `patent-creator health` shows where the data folder is, and `patent-creator config path` shows the settings file. If you put keys in a `.env` file, delete that too. Your Claude conversations and Claude Code's log files are kept separately, so delete those in Claude or from its own folder. To delete something a search service has kept, contact that service.
 
 ## Children
 

@@ -1,6 +1,6 @@
 {
   "name": "patent-creator",
-  "description": "Patent drafting, prior-art search, USPTO rule search and compliance checks for Claude Code. Needs the companion patent-creator tool (README Quick Start, Step 1) for search and checks.",
+  "description": "Find out whether your idea already exists, whether a patent is worth it, and turn it into a draft a patent professional can review. Also reviews claims and looks up patent rules.",
   "author": {
     "name": "RobThePCGuy"
   },
@@ -10,14 +10,12 @@
   "privacyPolicyUrl": "https://github.com/RobThePCGuy/Claude-Patent-Creator/blob/main/PRIVACY.md",
   "keywords": [
     "patent",
-    "uspto",
-    "mpep",
-    "patent-review",
-    "claims-analysis",
     "prior-art",
     "patent-search",
-    "bigquery",
-    "diagrams"
+    "claims",
+    "invention",
+    "uspto",
+    "patent-review"
   ],
-  "version": "1.2.1"
+  "version": "1.3.0"
 }

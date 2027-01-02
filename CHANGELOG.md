@@ -10,11 +10,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 ### Added
 - `PRIVACY.md`, which lists what the plugin and tools read, save and send. The
   plugin links to it (plugin version 1.2.1).
-- `patent-creator/`, a text-only copy of the plugin for Claude's plugin
-  directory, which refuses hooks, scripts and install commands from
-  organizations it hasn't Verified. `scripts/build_plugin.py` builds
-  it from `skills/`, `agents/` and `commands/`, and a test fails when it is out
-  of date. The full plugin is unchanged.
+- `patent-creator/`, a smaller plugin for Claude's plugin directory. It works
+  with Claude's own abilities and needs nothing installed, because the
+  directory refuses plugins that lead people to add a local MCP server. The
+  full plugin is unchanged.
 
 ## [0.3.5] - 2026-12-31
 

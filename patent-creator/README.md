@@ -1,51 +1,44 @@
 # Patent Creator
 
-Guided patent drafting, prior-art search and rule checks for Claude Code.
+Find out whether your idea already exists, and turn it into a draft a patent professional can review.
 
-> **Not using Claude Code? Get [Patent Creator Studio](https://github.com/PatentCreatorStudio/Patent-Creator-Studio/releases).** It's a free desktop app for Mac and Windows that walks you through the same work one step at a time, with no terminal and no Python setup.
+There's nothing to install besides the plugin. It works with what Claude can already do.
 
-> **This is a beta, and it can be wrong.** It writes drafts for a registered patent attorney or agent to review. It doesn't give legal advice, and it doesn't file anything. A clean report doesn't mean your application is ready to file, so have a professional check it first. Found a problem? [Report it here](https://github.com/RobThePCGuy/Claude-Patent-Creator/issues).
+> **This is a beta, and it can be wrong.** It writes drafts for a registered patent attorney or agent to review. It doesn't give legal advice, and it doesn't file anything. Found a problem? [Report it here](https://github.com/RobThePCGuy/Claude-Patent-Creator/issues).
 
 ## What it does
 
-- **Search for prior art.** Look for existing patents close to your idea before you spend money on it.
-- **Draft an application.** Go from a description to claims, a specification and drawings that a professional can review.
-- **Check a draft.** Review claims, specification and formalities against US, European and international (PCT) rules.
-- **Look up the rules.** Ask a patent-rule question and get the passage it came from.
-
-## What you need
-
-This plugin holds the instructions Claude follows. The searches and checks are done by a separate free program, the Patent Creator tools, which you install once on your computer. Follow [Step 1 of the Quick Start](https://github.com/RobThePCGuy/Claude-Patent-Creator#quick-start). Setup can take up to 45 minutes, most of it waiting.
-
-Until the tools are installed, Claude can explain and draft, but it can't run the patent searches or the automated checks.
-
-Patent search also needs a free key from SerpApi or the European Patent Office. Step 3 of the Quick Start covers it.
+- **create-patent** takes your idea from a rough description to a draft US application. It asks whether a patent is worth it before you spend money, and it tells you when the answer is no.
+- **search-prior-art** looks for patents, products, code and papers close to your idea.
+- **review-claims** checks patent claims for unclear wording and weak spots, and suggests fixes.
+- **review-application** checks a whole draft for gaps and contradictions.
+- **patent-rules** answers US, European and international patent questions from the official sources.
 
 ## Try it
 
-- `/patent-creator:create-patent` walks you from an idea to a US draft.
-- `/patent-creator:search-prior-art` looks for patents close to yours.
-- `/patent-creator:review-claims` checks claims you already have.
-- Or just ask: "Search MPEP for claim definiteness requirements."
+- "I built a self-watering planter that texts me. Is it worth patenting?"
+- "Has anyone already made this?"
+- "Check these claims."
+- "How long after showing my idea in public do I have to file?"
 
-## What leaves your computer
+## What it can't do
 
-The plugin itself has no server, no hooks and no tracking. Claude reads what you give it, as in any Claude conversation. When you ask for a search, the Patent Creator tools send the search terms to the service that answers it:
+The search is a first check with web search. It can find something close to your idea, but finding nothing doesn't mean your idea is new. A full search takes a patent professional or a dedicated search tool.
 
-- SerpApi, for Google Patents
-- the European Patent Office's OPS service
-- Google BigQuery, if you turn it on
-- the USPTO's Open Data Portal, if you turn it on
-- OpenAlex, Semantic Scholar, arXiv and Crossref, for published papers
-- the Internet Archive, to check when a web page was first public
-- Anthropic's or OpenAI's API, to reword rule searches, only if you turn it on
+## Patent Creator Studio
 
-An idea that isn't filed yet is worth being careful with. Keep search terms general enough that they don't give away the invention.
+[Patent Creator Studio](https://github.com/PatentCreatorStudio/Patent-Creator-Studio) is a separate free desktop app for Mac and Windows, from the same developer. It searches patent databases directly, runs automated checks on your draft, and walks you through the work one step at a time. This plugin doesn't need it.
 
-The rule search and the automated checks run on your computer. Setup downloads the rulebooks from the USPTO, the European Patent Office and WIPO, and the search models from Hugging Face.
+## Your data
 
-Drafts can include inventor names and addresses. They're saved on your computer, and none of it is sent to the developer. The full details are in the [privacy policy](https://github.com/RobThePCGuy/Claude-Patent-Creator/blob/main/PRIVACY.md).
+The plugin is a set of written instructions. It has no server, no scripts and no tracking, and nothing is sent to the developer.
 
-## Source
+- Claude reads the invention details and files you give it. Those can include inventor names and addresses.
+- Drafts are saved where you ask Claude to save them.
+- When Claude searches the web or opens a page, the search phrases and addresses go out through Claude's own web tools. Until you've filed, keep your searches general.
 
-The full project, with the tools' source code, is at [RobThePCGuy/Claude-Patent-Creator](https://github.com/RobThePCGuy/Claude-Patent-Creator). MIT license.
+[Privacy policy](https://github.com/RobThePCGuy/Claude-Patent-Creator/blob/main/PRIVACY.md)
+
+## License
+
+MIT
